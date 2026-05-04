@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/features.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Start Header -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <a class="logo" href="#">SWB Dashboard</a>
+          <div class="info-user">
+            <p>Welcome <span id="user-name"></span></p>
+              <button id="logout-btn" class="btn-logout">Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- End Header -->
+    <!-- Start Features -->
+    <aside class="layout">
+      <div id="btn-menu"></div>
+      <div class="left-side" id="side"></div>
+      <main class="right-side">
+        <div class="header-task">
+          <h2>Features Management</h2>
+          <button onclick="openModalAdd()">+ Add New Features</button>
+        </div>
+        <div class="cards" id="tasks-content">
+          <table>
+          <thead>
+            <tr>
+              <th>id</th>
+              <th>icon</th>
+              <th>title</th>
+              <th>action</th>
+            </tr>
+          </thead>
+          <tbody id="table-content"></tbody>
+          </table>
+        </div>
+      </main>
+    </aside>
+    <!-- End Features -->
+    <!-- Modal ADD -->
+    <div class="modal" id="modal-add">
+      <div class="modal-container">
+        <h2>Create New Features</h2>
+        <div class="form">
+          <label for="">Icon</label>
+          <input type="text" placeholder="icon" id="user-icon" required />
+          <label for="">Title</label>
+          <input
+          type="text"
+            required
+            name=""
+            placeholder="Title"
+            id="user-title"
+          ></input>
+          <label for="">Description</label>
+          <textarea name="" id="user-description" placeholder="Description"></textarea>
+         
+        </div>
+        <div class="buttons">
+          <button class="btn-create" onclick="createNewTask()">Create</button>
+          <button class="btn-cancel" onclick="closeModalAdd()">Cancel</button>
+        </div>
+      </div>
+    </div>
+    <!-- End Modal -->
+    <!-- Modal Edit-->
+    <div class="modal" id="modal-edit">
+      <div class="modal-container">
+        <h2>Edit Features</h2>
+        <div class="form">
+          <label for="">Icon</label>
+          <input type="text" placeholder="icon" id="user-icon-edit" />
+        
+          <label for="">Title</label>
+          <input type="text" placeholder="title" id="user-title-edit">
+          <label for="">Description</label>
+            <textarea
+            name=""
+            placeholder="Task description"
+            id="user-description-edit"
+          ></textarea>
+         
+        </div>
+        <div class="buttons">
+          <button class="btn-create" onclick="updateTask()">Update</button>
+          <button class="btn-cancel" onclick="closeModalEdit()">Cancel</button>
+        </div>
+      </div>
+    </div>
+    <!-- End Modal -->
+  </body>
+  <script src="js/Dashboard.js"></script>
+  <script src="js/features.js"></script>
+  <script>
+    let userName = JSON.parse(localStorage.getItem("user"));
+    let cleanName = userName.split("@")[0];
+    document.getElementById("user-name").innerHTML = cleanName;
+  </script>
+</html>

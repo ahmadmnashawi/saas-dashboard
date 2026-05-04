@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Main CSS Style -->
+    <link rel="stylesheet" href="css/Dashboard.css" />
+    <title>Dashboard</title>
+  </head>
+  <body>
+    <!-- Start Header -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <a class="logo" href="#">SWB Dashboard</a>
+          <div class="info-user">
+            <p>Welcome <span id="user-name"></span></p>
+            <button id="logout-btn" class="btn-logout">Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- End Header -->
+    <aside class="layout">
+      <div id="btn-menu">></div>
+      <div class="left-side" id="side">
+        <!-- <a href="./Dashboard.html" class="item active">
+          <span>📊</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="./tasks.html" class="item">
+          <p>✅</p>
+          <p>Tasks</p>
+        </a>
+        <a href="./project.html" class="item">
+          <p>📁</p>
+          <p>Projects</p>
+        </a> -->
+      </div>
+      <main class="right-side">
+        <h2>Dashboard Overview</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="text-info">
+              <h4>Total Tasks</h4>
+              <p>24</p>
+            </div>
+            <p class="icon one">✅</p>
+          </div>
+          <div class="card">
+            <div class="text-info">
+              <h4>Completed</h4>
+              <p>18</p>
+            </div>
+            <p class="icon two">✓</p>
+          </div>
+          <div class="card">
+            <div class="text-info">
+              <h4>In Progress</h4>
+              <p>4</p>
+            </div>
+            <p class="icon three">⏳</p>
+          </div>
+          <div class="card">
+            <div class="text-info">
+              <h4>Projects</h4>
+              <p>6</p>
+            </div>
+            <p class="icon four">📁</p>
+          </div>
+        </div>
+        <div class="recent-activity">
+          <h3>Recent Activity</h3>
+          <div class="card">
+            <p class="icon one">✓</p>
+            <div class="text-info">
+              <h4>Task completed</h4>
+              <p>2 hours ago</p>
+            </div>
+          </div>
+          <div class="card">
+            <p class="icon two">+</p>
+            <div class="text-info">
+              <h4>New project created</h4>
+              <p>5 hours ago</p>
+            </div>
+          </div>
+          <div class="card">
+            <p class="icon three">⏳</p>
+            <div class="text-info">
+              <h4>Task in progress</h4>
+              <p>1 day ago</p>
+            </div>
+          </div>
+        </div>
+      </main>
+    </aside>
+    <script src="./js/Dashboard.js"></script>
+
+  </body>
+</html>
+
+<!-- http://127.0.0.1:8000/api/auth/register POST
+http://127.0.0.1:8000/api/auth/login POST
+http://127.0.0.1:8000/api/auth/logout GET
+http://127.0.0.1:8000/api/auth/profile GET
+http://127.0.0.1:8000/api/trips/12 DELETE
+http://127.0.0.1:8000/api/trips/13 POST
+http://127.0.0.1:8000/api/trip/1  GET
+http://127.0.0.1:8000/api/trips GET
+http://127.0.0.1:8000/api/trips POST
+http://127.0.0.1:8000/api/bookings/3/cancel POST
+http://127.0.0.1:8000/api/bookings POST
+http://127.0.0.1:8000/api/my-bookings GET
+http://127.0.0.1:8000/api/bookings GET
+http://127.0.0.1:8000/api/reviews/rating POST
+http://127.0.0.1:8000/api/reviews/3 DELETE
+http://127.0.0.1:8000/api/reviews/comment POST
+http://127.0.0.1:8000/api/reviews/comment/2 DELETE
+http://127.0.0.1:8000/api/favorites/2 POST
+http://127.0.0.1:8000/api/favorites/3 DELETE
+http://127.0.0.1:8000/api/favorites  GET -->

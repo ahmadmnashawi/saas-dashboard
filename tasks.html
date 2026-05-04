@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/tasks.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <a class="logo" href="#">SWB Dashboard</a>
+          <div class="info-user">
+            <p>Welcome <span id="user-name"></span></p>
+            <button class="btn-logout">Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <aside class="layout">
+      <div class="left-side" id="side">
+        <!-- <a href="Dashboard.html" class="item active">
+          <span>📊</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="tasks.html" class="item">
+          <p>✅</p>
+          <p>Tasks</p>
+        </a>
+        <a href="./project.html" class="item">
+          <p>📁</p>
+          <p>Projects</p>
+        </a> -->
+      </div>
+      <main class="right-side">
+        <div class="header-task">
+          <h2>Tasks Management</h2>
+          <button onclick="openModalAdd()">+ Add New Task</button>
+        </div>
+        <div class="cards" id="tasks-content"></div>
+      </main>
+    </aside>
+    <!-- Modal ADD --> 
+     <div class="modal" id="modal-add">
+        <div class="modal-container">
+            <h2>Create New Task</h2>
+            <div class="form">
+                <label for="">Title</label>
+                <input type="text" placeholder="Task Title" id="user-task" required>
+                <label for="">Description</label>
+                <textarea required name=""  placeholder="Task description" id="user-description"></textarea>
+                <label for="">Status</label>
+                <select name="" id="user-select">
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+            </div>
+            <div class="buttons">
+            <button class="btn-create" onclick="createNewTask()">Create</button>
+            <button class="btn-cancel" onclick="closeModalAdd()">Cancel</button>
+            </div>
+        </div>
+     </div>
+    <!-- End Modal -->
+    <!-- Modal Edit--> 
+     <div class="modal" id="modal-edit">
+        <div class="modal-container">
+            <h2>Edit Task</h2>
+            <div class="form">
+                <label for="">Title</label>
+                <input type="text" placeholder="Task Title" id="edit-task">
+                <label for="">Description</label>
+                <textarea name=""  placeholder="Task description" id="edit-description"></textarea>
+                <label for="">Status</label>
+                <select name="" id="edit-select">
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+            </div>
+            <div class="buttons">
+            <button class="btn-create" onclick="updateTask()">Update</button>
+            <button class="btn-cancel" onclick="closeModalEdit()">Cancel</button>
+            </div>
+        </div>
+     </div>
+    <!-- End Modal -->
+  </body>
+  <script src="./js/Dashboard.js"></script>
+  <script src="./js/task.js"></script>
+</html>

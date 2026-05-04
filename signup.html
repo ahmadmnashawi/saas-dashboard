@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/signup.css" />
+    <title>Creat Account</title>
+  </head>
+  <body>
+    <div class="page-login">
+      <div class="content">
+        <div class="head">
+          <h2>Create Account</h2>
+          <p>Sign up to get started</p>
+        </div>
+        <form action="" onsubmit="signup(event)">
+          <div>
+            <label for="Full">Full Name</label>
+            <input type="text" placeholder="John Doe" id="Full" />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input
+              type="email"
+              placeholder="your.email@example.com"
+              id="email"
+            />
+          </div>
+          <div>
+            <label for="Password">Password</label>
+            <input type="password" placeholder="••••••" id="Password" />
+          </div>
+          <div>
+            <label for="ConfirmPassword">Confirm Password</label>
+            <input type="password" placeholder="••••••" id="Password2" />
+          </div>
+
+          <input class="btn-signin" type="submit" value="Sign up" />
+        </form>
+        <div class="text-login">
+          <p>Already have an account? </p>
+          <a href="./login.html">Sign in</a>
+        </div>
+        <a href="index.html" class="back-home">← Back to home</a>
+      </div>
+    </div>
+  </body>
+  <script src="./js/signup.js"></script>
+</html>

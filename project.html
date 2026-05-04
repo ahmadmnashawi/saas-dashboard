@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/Projects.css">
+    <title>Projects</title>
+</head>
+<body>
+     <!-- Start Header -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <a class="logo" href="#">SWB Dashboard</a>
+          <div class="info-user">
+            <p>Welcome <span id="user-name"></span></p>
+              <button id="logout-btn" class="btn-logout">Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- End Header -->
+    <aside class="layout ">
+        <div id="btn-menu">></div>
+      <div class="left-side" id="side">
+        <!-- <a href="./Dashboard.html" class="item active">
+          <span>📊</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="./tasks.html" class="item">
+          <p>✅</p>
+          <p>Tasks</p>
+        </a>
+        <a href="" class="item">
+          <p>📁</p>
+          <p>Projects</p>
+        </a> -->
+      </div>
+      <main class="right-side">
+        <div class="header-task">
+          <h2>Projects Management</h2>
+          <input type="text" onkeyup="searchb()" placeholder="Search By Title" id="search">
+        </div>
+        <div class="cards" id="project-content"></div>
+      </main>
+        <div id="modal-container"></div>
+      <!-- Start Modal Detalies -->
+         <div class="modal" id="modal-detalies">
+       
+     </div>
+      <!-- End Modal Detalies -->
+
+      <script src="./js/Dashboard.js"></script>
+      <script src="./js/project.js"></script>
+</body>
+
+</html>
